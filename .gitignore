@@ -1,0 +1,30 @@
+# 编译产物
+build/
+Debug/
+Release/
+cmake-build-*/
+*.o
+*.d
+*.lst
+*.map
+*.elf
+*.bin
+*.hex
+*.a
+*.su
+*.log
+
+# 不提交 HAL / CMSIS 库
+Drivers/
+
+# IDE 本地配置
+.vscode/
+
+# CubeMX 临时/备份
+*.ioc.bak
+.mxproject
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
